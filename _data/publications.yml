@@ -1,6 +1,10 @@
 # Listed newest first. Grouped by year on the Publications page; author names
 # matching "Elrod, K." are bolded automatically.
 - year: 2026
+  authors: "Elrod, K., Kavee, K., Flanigan, K.A., Bergés, M."
+  title: "Too Hot to Handle: Why Measuring Human Behavior in Street View Imagery Is Harder Than It Looks"
+  venue: "IFAC-PapersOnLine (IFAC Conference on Cyber-Physical-Human Systems, CPHS 2026), forthcoming"
+- year: 2026
   authors: "Elrod, K., Flanigan, K.A., Bergés, M."
   title: "Towards Unbiased Street View Coverage: How Many New Images Are Needed and Who Should Collect Them?"
   venue: "Proceedings of the 2026 ACM Sustainability Week (ACM Sustainability Week '26), 461–468"
