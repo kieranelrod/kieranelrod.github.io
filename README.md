@@ -8,7 +8,8 @@ Pushing to `main` builds the site and deploys it to the `gh-pages` branch.
 | What | Where |
 | --- | --- |
 | Bio / headshot | `index.html`, `assets/img/profile.jpg` |
-| Publications | `_data/publications.yml` |
+| Publications | `_data/publications.yml` (give each a `key`) |
+| Bio citations | `{% include cite.html keys="sociability,unbiased" %}` → `[2, 4]`, numbered as on the Publications tab, linked to the DOI |
 | News | `news.md` |
 | Nav tabs | `nav:` in `_config.yml` |
 | CVs | replace `assets/pdf/Elrod_CV.pdf` (academic) and `assets/pdf/Elrod_CV_1page.pdf` (one page) |

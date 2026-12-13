@@ -1,0 +1,24 @@
+{%- comment -%}
+  Numbered citation(s) matching the Publications page.
+  Usage: {% include cite.html keys="sociability,unbiased" %}  ->  [2, 4]
+  Numbers count down from the newest entry, exactly as publications.html does.
+  Each number links to the DOI, or to the entry on the Publications page if no DOI.
+{%- endcomment -%}
+{%- assign pubs = site.data.publications -%}
+{%- assign total = pubs.size -%}
+{%- assign wanted = include.keys | split: "," -%}
+{%- capture links -%}
+{%- for k in wanted -%}
+{%- assign key = k | strip -%}
+{%- for p in pubs -%}
+{%- if p.key == key -%}
+{%- assign num = total | minus: forloop.index0 -%}
+{%- if p.doi -%}{%- capture href -%}https://doi.org/{{ p.doi }}{%- endcapture -%}
+{%- else -%}{%- capture href -%}{{ '/publications/' | relative_url }}#{{ p.key }}{%- endcapture -%}{%- endif -%}
+<a class="cite" href="{{ href }}" title="{{ p.title | escape }}">{{ num }}</a>@@
+{%- endif -%}
+{%- endfor -%}
+{%- endfor -%}
+{%- endcapture -%}
+{%- assign parts = links | split: "@@" -%}
+[{{ parts | join: ", " }}]

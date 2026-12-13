@@ -1,26 +1,33 @@
 # Listed newest first. Grouped by year on the Publications page; author names
-# matching "Elrod, K." are bolded automatically.
+# matching "Elrod, K." are bolded automatically. `key` is used for bio citations:
+# {% include cite.html keys="sociability,unbiased" %} -> [2, 4], numbered as on the
+# Publications page and linked to the DOI (or to the entry if there is no DOI).
 - year: 2026
+  key: toohot
   authors: "Elrod, K., Kavee, K., Flanigan, K.A., Bergés, M."
   title: "Too Hot to Handle: Why Measuring Human Behavior in Street View Imagery Is Harder Than It Looks"
   venue: "IFAC-PapersOnLine (IFAC Conference on Cyber-Physical-Human Systems, CPHS 2026), forthcoming"
 - year: 2026
+  key: unbiased
   authors: "Elrod, K., Flanigan, K.A., Bergés, M."
   title: "Towards Unbiased Street View Coverage: How Many New Images Are Needed and Who Should Collect Them?"
   venue: "Proceedings of the 2026 ACM Sustainability Week (ACM Sustainability Week '26), 461–468"
   doi: 10.1145/3765611.3815493
 - year: 2026
+  key: shaker
   authors: "Djishev, R.*, Elrod, K.*, Tasik, C.*, DeClerck, J., Ouellette, B., Schultze, J., Danforth, S."
   title: "Evaluating the Effect of Shaker Placement Optimization Priorities on Multi-Axis Test Results"
   venue: "Dynamic Environments Testing, Vol. 7: Proceedings of the 43rd IMAC, A Conference and Exposition on Structural Dynamics, 121–142"
   doi: 10.13052/97887-438-0152-8_14
   note: "* denotes equal contribution"
 - year: 2025
+  key: sociability
   authors: "Elrod, K., Flanigan, K.A., Bergés, M."
   title: "Street View Sociability: Interpretable Analysis of Urban Social Behavior Across 15 Cities"
   venue: "Proceedings of the 12th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys '25), 282–286"
   doi: 10.1145/3736425.3772101
 - year: 2025
+  key: defining
   authors: "Elrod, K., Flanigan, K.A., Bergés, M."
   title: "Defining Social Capital and Social Infrastructure for Built Environment Design"
   venue: "Proceedings of the 12th ACM International Conference on Systems for Energy-Efficient Buildings, Cities, and Transportation (BuildSys '25), 369–375"

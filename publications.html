@@ -11,7 +11,7 @@ permalink: /publications/
 <h2>{{ y.name }}</h2>
 <ol class="pubs" start="{{ n }}" reversed>
   {%- for p in y.items %}
-  <li>
+  <li{% if p.key %} id="{{ p.key }}"{% endif %}>
     {{ p.authors | replace: "Elrod, K.", "<strong>Elrod, K.</strong>" }}; {{ p.title }}; <em>{{ p.venue }}</em>
     {%- if p.doi or p.pdf %}
     <span class="links">
