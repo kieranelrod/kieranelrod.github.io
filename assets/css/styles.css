@@ -122,4 +122,5 @@ footer img.license-icon { height: 1em; width: auto; vertical-align: text-bottom;
 
 ul.affiliations { margin-top: -.6rem; padding-left: 1.4rem; }
 ul.affiliations li { margin-bottom: .2rem; }
-ul.affiliations .sub { font-size: .9rem; }
+
+a.cite { font-size: .95em; }
