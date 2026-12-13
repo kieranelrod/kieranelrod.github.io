@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.title and page.url != "/" %}{{ page.title }} - {% endif %}{{ site.title }}</title>
+    <meta name="description" content="{{ page.description | default: 'Kieran Elrod, PhD student in Civil and Environmental Engineering at Carnegie Mellon University' }}">
+    <link rel="stylesheet" href="{{ '/assets/css/styles.css' | relative_url }}">
+</head>
+<body>
+<header>
+    <nav>
+        <ul>
+            {%- for item in site.nav %}
+            <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+            {%- endfor %}
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <article>
+        {%- if page.heading %}
+        <h1>{{ page.heading }}</h1>
+        {%- endif %}
+        {{ content }}
+    </article>
+</main>
+
+<footer>
+    <p>Last updated {{ site.git_updated | date: "%B %-d, %Y" }}
+    &mdash; Design adapted from <a href="https://brinkerhoff.science/">brinkerhoff.science</a>
+    &mdash; Built with <a href="https://jekyllrb.com/">Jekyll</a></p>
+    <p>This intentionally minimal website does not collect any data nor does it track you.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,28 @@
+---
+layout: default
+title: Publications
+heading: Publications
+permalink: /publications/
+---
+<p>See also <a href="{{ site.author.scholar }}">Google Scholar</a>.</p>
+{%- assign years = site.data.publications | group_by: "year" -%}
+{%- assign n = site.data.publications.size %}
+{%- for y in years %}
+<h2>{{ y.name }}</h2>
+<ol class="pubs" start="{{ n }}" reversed>
+  {%- for p in y.items %}
+  <li>
+    {{ p.authors | replace: "Elrod, K.", "<strong>Elrod, K.</strong>" }}; {{ p.title }}; <em>{{ p.venue }}</em>
+    {%- if p.doi or p.pdf %}
+    <span class="links">
+      {%- if p.doi %}<a href="https://doi.org/{{ p.doi }}"><strong>DOI</strong></a>{% endif %}
+      {%- if p.doi and p.pdf %} | {% endif %}
+      {%- if p.pdf %}<a href="{{ p.pdf | relative_url }}"><strong>PDF</strong></a>{% endif %}
+    </span>
+    {%- endif %}
+    {%- if p.note %}<span class="links note">{{ p.note }}</span>{% endif %}
+  </li>
+  {%- endfor %}
+</ol>
+{%- assign n = n | minus: y.size %}
+{%- endfor %}

@@ -1,5 +1,31 @@
-# Personal Website
+# kieranelrod.github.io
 
-My personal website, built with Jekyll.
+Minimal Jekyll site; layout and style adapted from [brinkerhoff.science](https://brinkerhoff.science/).
+Pushing to `main` builds the site and deploys it to the `gh-pages` branch.
 
-Built using the [al-folio](https://github.com/alshedivat/al-folio) theme.
+## Common edits
+
+| What | Where |
+| --- | --- |
+| Bio / headshot | `index.html`, `assets/img/profile.jpg` |
+| Publications | `_data/publications.yml` |
+| News | `news.md` |
+| Nav tabs | `nav:` in `_config.yml` |
+| CVs | replace `assets/pdf/Elrod_CV.pdf` (academic) and `assets/pdf/Elrod_CV_1page.pdf` (one page) |
+
+"Last updated" dates (footer and CV page) come from git commit dates, so they update on their own.
+
+## Updating the CVs from Overleaf
+
+```sh
+git clone https://git.overleaf.com/6a58e0fa992d399bda29eb41 cv-academic   # academic CV (elrod-cv.tex)
+git clone https://git.overleaf.com/6b0ee9f30bd70f6ae72f6b6e cv-onepage    # 1-page versions (autodesk-27/, ...)
+(cd cv-academic && latexmk -pdf elrod-cv.tex) && cp cv-academic/elrod-cv.pdf assets/pdf/Elrod_CV.pdf
+(cd cv-onepage/autodesk-27 && latexmk -pdf autodesk-resume.tex) && cp cv-onepage/autodesk-27/autodesk-resume.pdf assets/pdf/Elrod_CV_1page.pdf
+```
+
+## Local preview
+
+```sh
+bundle install && bundle exec jekyll serve
+```

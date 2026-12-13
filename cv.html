@@ -1,0 +1,26 @@
+---
+layout: default
+title: CV
+heading: Curriculum Vitae
+permalink: /cv/
+---
+{%- assign full_date = site.git_dates[site.cv.full] -%}
+{%- assign one_date = site.git_dates[site.cv.one_page] -%}
+
+<div class="cv-block">
+  <h2>Academic CV</h2>
+  <p class="cv-meta">Last updated {{ full_date | date: "%B %-d, %Y" }}
+    &mdash; <a href="{{ site.cv.full | relative_url }}" download><strong>Download PDF</strong></a></p>
+  <object class="cv-embed" data="{{ site.cv.full | relative_url }}#view=FitH" type="application/pdf">
+    <p>Your browser can't display the PDF here. <a href="{{ site.cv.full | relative_url }}">Open the academic CV</a>.</p>
+  </object>
+</div>
+
+<div class="cv-block">
+  <h2>One-page CV</h2>
+  <p class="cv-meta">Last updated {{ one_date | date: "%B %-d, %Y" }}
+    &mdash; <a href="{{ site.cv.one_page | relative_url }}" download><strong>Download PDF</strong></a></p>
+  <object class="cv-embed" data="{{ site.cv.one_page | relative_url }}#view=FitH" type="application/pdf">
+    <p>Your browser can't display the PDF here. <a href="{{ site.cv.one_page | relative_url }}">Open the one-page CV</a>.</p>
+  </object>
+</div>
