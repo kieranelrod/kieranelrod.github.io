@@ -124,3 +124,15 @@ ul.affiliations { margin-top: -.6rem; padding-left: 1.4rem; }
 ul.affiliations li { margin-bottom: .2rem; }
 
 a.cite { font-size: .95em; }
+
+.person-card .card-line { display: block; white-space: nowrap; }
+.rq-lead { margin-bottom: .3rem; }
+.rq-lead + ol { margin-top: 0; }
+
+/* balance the intro: slightly smaller card, text centered beside it */
+.intro-flex { align-items: center; }
+.person-card { max-width: 250px; }
+.person-card > img { max-width: 190px; }
+
+/* avoid one-word last lines where supported */
+p, li { text-wrap: pretty; }
