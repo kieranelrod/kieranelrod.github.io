@@ -113,7 +113,7 @@ a.cite { font-size: .95em; }
 
 .person-card { text-align: center; }
 .person-card > img {
-    width: 170px;
+    width: 140px;
     max-width: 100%;
     border: 2px solid var(--rule);
     border-radius: 50%;
