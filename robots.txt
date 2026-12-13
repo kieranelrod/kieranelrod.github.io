@@ -1,4 +1,0 @@
-User-agent: *
-Disallow:
-
-Sitemap: https://kieranelrod.github.io/sitemap.xml
