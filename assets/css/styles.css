@@ -151,5 +151,5 @@ p, li { text-wrap: pretty; }
 
 /* research figure at the bottom of the home page */
 .figure-lead { margin-top: 1.6rem; }
-.research-figure { margin: .4rem 0 0; width: min(1100px, calc(100vw - 2rem)); position: relative; left: 50%; transform: translateX(-50%); }
+.research-figure { margin: .4rem 0 0; }
 .research-figure img { width: 100%; height: auto; display: block; }
