@@ -13,6 +13,6 @@ permalink: /news/
 - **2026 May:** Presented *Towards Unbiased Street View Coverage* at ACM Sustainability Week '26.
 - **2026 April:** Awarded the NSF Graduate Research Fellowship.
 - **2026 March:** Won Best Pitch at the Civil Engineering in the Age of AI Industry Workshop.
-- **2025 November:** Two papers presented at ACM BuildSys '25.
+- **2025 November:** Presented *Street View Sociability: Interpretable Analysis of Urban Social Behavior Across 15 Cities* and *Defining Social Capital and Social Infrastructure for Built Environment Design* at ACM BuildSys '25.
 - **2025 September:** Website is (mostly) functional!
 {: .news}
