@@ -5,7 +5,7 @@ heading: News
 permalink: /news/
 ---
 
-- **2026 December:** Presented *Too Hot to Handle: Why Measuring Human Behavior in Street View Imagery Is Harder Than It Looks* (paper forthcoming in IFAC-PapersOnLine) and gave a flash talk and poster on *LiDAR-Based Human Action Recognition for Cyber-Physical-Social Built Environments* at the IFAC Conference on Cyber-Physical-Human Systems (CPHS) in Redondo Beach, CA.
+- **2026 December:** Presented *Too Hot to Handle: Why Measuring Human Behavior in Street View Imagery Is Harder Than It Looks* (paper in press in IFAC-PapersOnLine) and gave a flash talk and poster on *LiDAR-Based Human Action Recognition for Cyber-Physical-Social Built Environments* at the IFAC Conference on Cyber-Physical-Human Systems (CPHS) in Redondo Beach, CA.
 - **2026 November:** Became an affiliate of the University Center for Social and Urban Research at the University of Pittsburgh. Gave talks at the Cambridge Cognitive Architecture Lab and CMU's Dynamic Decision Making Laboratory.
 - **2026 October:** Received travel funding to present at CPHS, and was selected for the Pittsburgh delegation to the Connected Cities Conference.
 - **2026 August:** Presented on social capital and community resilience to the NIST Community Resilience Team, and on third spaces in Pittsburgh to the Office of Nighttime Economy, the Pittsburgh Chamber of Connection, and RAND.
