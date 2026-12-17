@@ -6,6 +6,7 @@ permalink: /news/
 ---
 
 - **2026 December:** Presented the paper *Too Hot to Handle: Why Measuring Human Behavior in Street View Imagery Is Harder Than It Looks* (in press in IFAC-PapersOnLine) and gave a flash talk and poster on *LiDAR-Based Human Action Recognition for Cyber-Physical-Social Built Environments* at the IFAC Conference on Cyber-Physical-Human Systems (CPHS) in Redondo Beach, CA. Thank you to CPHS and the Carnegie Mellon University Graduate Student Assembly for travel funding!
+- **2026 November:** My research on measuring and modeling social interaction in third spaces (including the LiDAR testbed in CMU's Hunt Library) was featured in the CMU Civil and Environmental Engineering news story [*Designing spaces that build human connection*](https://cee.engineering.cmu.edu/news/2026/11/4-third-spaces.html).
 - **2026 November:** Became an affiliate of the University Center for Social and Urban Research at the University of Pittsburgh. Gave talks at the Cambridge Cognitive Architecture Lab and CMU's Dynamic Decision Making Laboratory.
 - **2026 October:** Received travel funding from CPHS and the Carnegie Mellon University Graduate Student Assembly to present at CPHS, and was selected for the Pittsburgh delegation to the Connected Cities Conference.
 - **2026 August:** Gave presentations on social capital and community resilience to the NIST Community Resilience Team, and on third spaces in Pittsburgh to the Office of Nighttime Economy, the Pittsburgh Chamber of Connection, and RAND.
