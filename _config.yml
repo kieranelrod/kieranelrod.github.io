@@ -18,6 +18,7 @@ nav:
   - { title: CV, url: /cv/ }
   - { title: Teaching, url: /teaching/ }
   - { title: News, url: /news/ }
+  - { title: Contact, url: /contact/ }
 
 # CV files; "updated" dates are read from git history at build time (_plugins/git_dates.rb)
 cv:
