@@ -19,9 +19,10 @@ Pushing to `main` builds the site and deploys it to the `gh-pages` branch.
 ## Updating the CVs from Overleaf
 
 ```sh
-git clone https://git.overleaf.com/6a58e0fa992d399bda29eb41 cv-academic   # academic CV (elrod-cv.tex)
+git clone https://git.overleaf.com/6a58e0fa992d399bda29eb41 cv-academic   # academic CV (elrod-cv-condensed.tex; elrod-cv.tex is the full master, not posted)
 git clone https://git.overleaf.com/6b0ee9f30bd70f6ae72f6b6e cv-onepage    # 1-page versions (autodesk-27/, ...)
-(cd cv-academic && latexmk -pdf elrod-cv.tex) && cp cv-academic/elrod-cv.pdf assets/pdf/Elrod_CV.pdf
+# the posted CV leaves out the phone number
+(cd cv-academic && sed 's/ \$|\$ (650) [0-9-]*//' elrod-cv-condensed.tex > web.tex && latexmk -pdf web.tex) && cp cv-academic/web.pdf assets/pdf/Elrod_CV.pdf
 (cd cv-onepage/autodesk-27 && latexmk -pdf autodesk-resume.tex) && cp cv-onepage/autodesk-27/autodesk-resume.pdf assets/pdf/Elrod_CV_1page.pdf
 ```
 
