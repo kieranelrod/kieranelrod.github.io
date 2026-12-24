@@ -32,3 +32,12 @@ git clone https://git.overleaf.com/6b0ee9f30bd70f6ae72f6b6e cv-onepage    # 1-pa
 ```sh
 bundle install && bundle exec jekyll serve
 ```
+
+## Ideas for later
+
+Not planned yet; look here before the next redesign.
+
+- **Projects page, faculty-style funding breakdown:** [Network Dynamics Lab, Georgia Tech](https://ndl.gatech.edu/?page_id=854) (saved Dec 2026).
+  One page per research theme: a short theme summary, then a description per grant with its acknowledgment, and a
+  sidebar listing each funder with program and grant number, amount, duration and title, then collaborators (faculty, students).
+  Worth borrowing as the number of grants grows: theme pages, grant title and duration, named collaborators.
