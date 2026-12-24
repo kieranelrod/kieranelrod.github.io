@@ -15,6 +15,6 @@
     - { key: domi, name: "City of Pittsburgh Department of Mobility and Infrastructure (DOMI)", logo: city-of-pittsburgh.svg, url: "https://www.pittsburghpa.gov/domi" }
     - { key: safety21, name: "Safety21", logo: safety21.png, url: "https://safety21.cmu.edu/" }
     - { key: chamber, name: "Pittsburgh and US Chambers of Connection", logo: chamber-of-connection.png, url: "https://www.chamberofconnection.org/pittsburgh" }
-    - { key: reconnect, name: "re+connect", logo: reconnect.png, url: "https://repluscollective.org/solutions" }
+    - { key: recollective, name: "re+collective", logo: recollective.png, url: "https://repluscollective.org/" }
     - { key: rebuild, name: "Rebuild Bay County", logo: rebuild-bay-county.png, url: "https://rebuildbaycounty.org/" }
     - { key: united-way, name: "United Way of Northwest Florida", logo: united-way-nwfl.png, url: "https://www.unitedwaynwfl.org/" }
