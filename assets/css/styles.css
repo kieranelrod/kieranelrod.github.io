@@ -79,6 +79,7 @@ ol.pubs .links { display: block; margin-top: .15rem; font-size: .9rem; }
 ul.project { padding-left: 1.4rem; }
 ul.project li { margin-bottom: .2rem; }
 
+h2 .dates { font-size: .9rem; font-weight: normal; color: var(--muted); margin-left: .4rem; }
 .logo-lead { margin-bottom: .4rem; }
 ul.logos { display: flex; flex-wrap: wrap; gap: 1rem 1.25rem; list-style: none; margin: 0 0 1.5rem; padding: 0; }
 ul.logos li { width: 165px; text-align: center; }

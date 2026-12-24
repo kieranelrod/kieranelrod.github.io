@@ -1,32 +1,39 @@
 # Shown in this order on the Projects page. `papers` takes publication keys from
 # publications.yml ("sociability,unbiased"). `partners`, `support`, `papers` and `outcomes` are optional.
+# The NSF GRFP is a personal fellowship, so it is listed once in projects.html, not per project.
 # If a funder or partner is new, also add it (and its logo) to supporters.yml.
 - title: Social interaction in third spaces
+  dates: "Ongoing"
   summary: "Measuring and modeling how people use and meet in shared spaces, using privacy-preserving LiDAR and surveys in CMU's Hunt Library."
-  partners: "CMU Libraries"
-  support: "NSF Grant No. 2425121; NSF Graduate Research Fellowship"
+  partners: "CMU Libraries; CMU Facilities Management; De Fer Coffee & Tea"
+  support: "NSF Grant No. 2425121"
   papers: "defining"
   outcomes: "flash talk and poster at CPHS 2026; <a href=\"https://cee.engineering.cmu.edu/news/2026/11/4-third-spaces.html\">CMU news feature</a>"
 - title: Street view images as behavioral data
+  dates: "Ongoing"
   summary: "Using street view images to study social behavior in cities, and correcting for the bias in when and where those images are collected."
-  support: "NSF Grant No. 2425121; NSF Graduate Research Fellowship"
+  support: "NSF Grant No. 2425121"
   papers: "sociability,unbiased,toohot"
   outcomes: "talk at EMI 2026"
 - title: Social capital and resilience on the Gulf Coast
+  dates: "Ongoing"
   summary: "Working with community organizations in Florida to understand how social infrastructure supports social capital and disaster resilience."
   partners: "re+connect; Rebuild Bay County; United Way of Northwest Florida"
   support: "Wilton E. Scott Institute for Energy Innovation seed grant"
-  outcomes: "talk to the NIST Community Resilience Team; ongoing"
+  outcomes: "talk to the NIST Community Resilience Team"
 - title: Third spaces and transportation safety in Pittsburgh
-  summary: "Pittsburgh's State of Mobility & Safety Perception Survey asked residents how they travel and how safe they feel. I contributed questions on the third spaces where people regularly spend time and on how many people they could rely on for help, such as a ride. With more than 3,600 responses, I study how third spaces and access to them relate to social capital across the city, and I contributed to a report for DOMI on how residents perceive transportation safety."
+  dates: "Ongoing"
+  summary: "Pittsburgh's State of Mobility & Safety Perception Survey asked residents how they travel and how safe they feel. I contributed questions on the third spaces where people regularly spend time and on how many people they could rely on for help, such as a ride. With more than 3,600 responses, I study how third spaces and access to them relate to social capital across the city, and I contributed to a report for DOMI on how residents perceive transportation safety. Follow-up fieldwork observing third spaces around the city is ongoing."
   partners: "City of Pittsburgh Department of Mobility and Infrastructure (DOMI); Safety21"
-  support: "NSF Grant No. 2425121; NSF Graduate Research Fellowship"
+  support: "NSF Grant No. 2425121"
   outcomes: "report to DOMI on transportation safety perception (December 2026); talk to the Pittsburgh Office of Nighttime Economy, the Pittsburgh Chamber of Connection, and RAND"
-- title: Measuring social connection with the Chamber of Connection
+- title: Measuring social connection in Pittsburgh
+  dates: "Ongoing"
   summary: "As an affiliate researcher with the Pittsburgh Chamber of Connection, I develop surveys toward a certification that would recognize places that work well as third spaces, intended for use by the national US Chamber of Connection. I also administer the Six Points of Connection survey, which measures social connection among Pittsburghers."
   partners: "Pittsburgh Chamber of Connection; US Chamber of Connection"
-  outcomes: "contributions to the <em>Connected Cities Blueprint</em> (forthcoming, January 2027); member of the Pittsburgh delegation to the Connected Cities Summit; ongoing"
-- title: Multi-axis vibration testing (2024)
+  outcomes: "contributions to the <em>Connected Cities Blueprint</em> (forthcoming, January 2027); member of the Pittsburgh delegation to the Connected Cities Summit"
+- title: Multi-axis vibration testing
+  dates: "2024"
   summary: "Choosing shaker locations so that laboratory vibration tests better reproduce field conditions."
   support: "Los Alamos National Laboratory, through the Los Alamos Dynamics Summer School"
   papers: "shaker"

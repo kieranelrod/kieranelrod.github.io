@@ -5,6 +5,7 @@ heading: Projects
 permalink: /projects/
 description: Research projects by Kieran Elrod, with their partners, support, and outcomes
 ---
+<p><strong>Personal fellowship:</strong> My doctoral research is supported by a National Science Foundation Graduate Research Fellowship (2026 to present).</p>
 {%- for g in site.data.supporters %}
 <p class="logo-lead"><strong>{{ g.group }}:</strong></p>
 <ul class="logos">
@@ -16,7 +17,7 @@ description: Research projects by Kieran Elrod, with their partners, support, an
 </ul>
 {%- endfor %}
 {% for p in site.data.projects %}
-<h2>{{ p.title }}</h2>
+<h2>{{ p.title }} <span class="dates">{{ p.dates }}</span></h2>
 <p>{{ p.summary }}</p>
 <ul class="project">
   {%- if p.partners %}

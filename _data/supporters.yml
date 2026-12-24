@@ -1,6 +1,6 @@
 # Logo tiles at the top of the Projects page. Leave out `logo` to show only the name.
 # Logo files live in assets/img/logos/.
-- group: Supported by
+- group: Project support
   items:
     - { name: "National Science Foundation", logo: nsf.png }
     - { name: "Wilton E. Scott Institute for Energy Innovation", logo: scott-institute.svg }
@@ -8,6 +8,8 @@
 - group: Partners
   items:
     - { name: "CMU Libraries", logo: cmu-libraries.svg }
+    - { name: "CMU Facilities Management" }
+    - { name: "De Fer Coffee & Tea", logo: de-fer.png }
     - { name: "City of Pittsburgh Department of Mobility and Infrastructure (DOMI)" }
     - { name: "Safety21", logo: safety21.png }
     - { name: "Pittsburgh Chamber of Connection", logo: chamber-of-connection.png }
