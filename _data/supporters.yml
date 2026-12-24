@@ -1,18 +1,19 @@
-# Logo tiles at the top of the Projects page. Leave out `logo` to show only the name.
+# Funders and partners: every logo on the Projects page comes from here.
+# projects.yml refers to them by `key`; the full list at the bottom shows `name`.
 # Logo files live in assets/img/logos/.
-- group: Project support
+- group: Funders
   items:
-    - { name: "National Science Foundation", logo: nsf.png }
-    - { name: "Wilton E. Scott Institute for Energy Innovation", logo: scott-institute.svg }
-    - { name: "Los Alamos National Laboratory", logo: lanl.png }
+    - { key: nsf, name: "National Science Foundation", logo: nsf.png }
+    - { key: scott, name: "Wilton E. Scott Institute for Energy Innovation", logo: scott-institute.svg }
+    - { key: lanl, name: "Los Alamos National Laboratory", logo: lanl.png }
 - group: Partners
   items:
-    - { name: "CMU Libraries", logo: cmu-libraries.svg }
-    - { name: "CMU Facilities Management" }
-    - { name: "De Fer Coffee & Tea", logo: de-fer.png }
-    - { name: "City of Pittsburgh Department of Mobility and Infrastructure (DOMI)" }
-    - { name: "Safety21", logo: safety21.png }
-    - { name: "Pittsburgh Chamber of Connection", logo: chamber-of-connection.png }
-    - { name: "re+connect", logo: reconnect.png }
-    - { name: "Rebuild Bay County", logo: rebuild-bay-county.png }
-    - { name: "United Way of Northwest Florida", logo: united-way-nwfl.png }
+    - { key: cmu-libraries, name: "CMU Libraries", logo: cmu-libraries.svg }
+    - { key: cmu-facilities, name: "CMU Facilities Management", logo: cmu.png }
+    - { key: de-fer, name: "De Fer Coffee & Tea", logo: de-fer.png }
+    - { key: domi, name: "City of Pittsburgh Department of Mobility and Infrastructure (DOMI)", logo: city-of-pittsburgh.svg }
+    - { key: safety21, name: "Safety21", logo: safety21.png }
+    - { key: chamber, name: "Pittsburgh and US Chambers of Connection", logo: chamber-of-connection.png }
+    - { key: reconnect, name: "re+connect", logo: reconnect.png }
+    - { key: rebuild, name: "Rebuild Bay County", logo: rebuild-bay-county.png }
+    - { key: united-way, name: "United Way of Northwest Florida", logo: united-way-nwfl.png }

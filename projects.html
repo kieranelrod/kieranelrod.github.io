@@ -5,27 +5,40 @@ heading: Projects
 permalink: /projects/
 description: Research projects by Kieran Elrod, with their partners, support, and outcomes
 ---
+{%- for p in site.data.projects %}
+<section class="project">
+  <h2>{{ p.title }} <span class="dates">{{ p.dates }}</span></h2>
+  <div class="project-body">
+    <p>{{ p.summary }}</p>
+    <p><strong>Outcomes:</strong> {% if p.papers %}{% if p.papers contains "," %}Papers{% else %}Paper{% endif %} {% include cite.html keys=p.papers %}{% if p.outcomes %}; {% endif %}{% endif %}{{ p.outcomes }}</p>
+  </div>
+  <div class="project-logos funders">
+    {%- if p.funders %}
+    <h3>Funding</h3>
+    {%- for f in p.funders %}
+    <div>{% include logo.html key=f.key %}{% if f.note %}<span class="grant">{{ f.note }}</span>{% endif %}</div>
+    {%- endfor %}
+    {%- endif %}
+  </div>
+  <div class="project-logos partners">
+    {%- if p.partners %}
+    <h3>Partners</h3>
+    {%- for k in p.partners %}
+    <div>{% include logo.html key=k %}</div>
+    {%- endfor %}
+    {%- endif %}
+  </div>
+</section>
+{%- endfor %}
+
+<h2 class="all-supporters">All funders and partners</h2>
 <p><strong>Personal fellowship:</strong> My doctoral research is supported by a National Science Foundation Graduate Research Fellowship (2026 to present).</p>
 {%- for g in site.data.supporters %}
 <p class="logo-lead"><strong>{{ g.group }}:</strong></p>
 <ul class="logos">
   {%- for o in g.items %}
-  <li{% unless o.logo %} class="text-only"{% endunless %}>
-    {%- if o.logo %}<span class="logo"><img src="{{ '/assets/img/logos/' | append: o.logo | relative_url }}" alt=""></span>{% endif -%}
+  <li><span class="logo"><img src="{{ '/assets/img/logos/' | append: o.logo | relative_url }}" alt=""></span>
     <span class="logo-name">{{ o.name }}</span></li>
   {%- endfor %}
 </ul>
 {%- endfor %}
-{% for p in site.data.projects %}
-<h2>{{ p.title }} <span class="dates">{{ p.dates }}</span></h2>
-<p>{{ p.summary }}</p>
-<ul class="project">
-  {%- if p.partners %}
-  <li><strong>Partners:</strong> {{ p.partners }}</li>
-  {%- endif %}
-  {%- if p.support %}
-  <li><strong>Support:</strong> {{ p.support }}</li>
-  {%- endif %}
-  <li><strong>Outcomes:</strong> {% if p.papers %}{% if p.papers contains "," %}Papers{% else %}Paper{% endif %} {% include cite.html keys=p.papers %}{% if p.outcomes %}; {% endif %}{% endif %}{{ p.outcomes }}</li>
-</ul>
-{% endfor %}

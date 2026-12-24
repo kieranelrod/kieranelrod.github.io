@@ -1,0 +1,4 @@
+{%- comment -%} Logo for one supporters.yml key: {% include logo.html key="nsf" %} {%- endcomment -%}
+{%- for g in site.data.supporters -%}{%- for o in g.items -%}{%- if o.key == include.key -%}
+<img src="{{ '/assets/img/logos/' | append: o.logo | relative_url }}" alt="{{ o.name | escape }}" title="{{ o.name | escape }}">
+{%- endif -%}{%- endfor -%}{%- endfor -%}
