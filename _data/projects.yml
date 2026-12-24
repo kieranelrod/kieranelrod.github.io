@@ -1,18 +1,18 @@
 # Shown in this order on the Projects page. `papers` takes publication keys from
 # publications.yml ("sociability,unbiased"). `funders`, `partners`, `papers` and `outcomes` are optional.
-# `funders` (with an optional `note` such as a grant number) and `partners` are keys from supporters.yml.
+# `funders` (with an optional `note` such as a grant number, and `url` to link to the award instead of the funder) and `partners` are keys from supporters.yml.
 # The NSF GRFP is a personal fellowship, so it is listed once in projects.html, not per project.
 - title: Social interaction in third spaces
   dates: "Ongoing"
   summary: "Measuring and modeling how people use and meet in shared spaces, using privacy-preserving LiDAR and surveys in CMU's Hunt Library."
   partners: [cmu-libraries, cmu-facilities, de-fer]
-  funders: [{ key: nsf, note: "Grant No. 2425121" }]
+  funders: [{ key: nsf, note: "Grant No. 2425121", url: "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2425121" }]
   papers: "defining"
   outcomes: "flash talk and poster at CPHS 2026; <a href=\"https://cee.engineering.cmu.edu/news/2026/11/4-third-spaces.html\">CMU news feature</a>"
 - title: Street view images as behavioral data
   dates: "Ongoing"
   summary: "Using street view images to study social behavior in cities, and correcting for the bias in when and where those images are collected."
-  funders: [{ key: nsf, note: "Grant No. 2425121" }]
+  funders: [{ key: nsf, note: "Grant No. 2425121", url: "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2425121" }]
   papers: "sociability,unbiased,toohot"
   outcomes: "talk at EMI 2026"
 - title: Social capital and resilience on the Gulf Coast
@@ -25,7 +25,7 @@
   dates: "Ongoing"
   summary: "Pittsburgh's State of Mobility & Safety Perception Survey asked residents how they travel and how safe they feel. I contributed questions on the third spaces where people regularly spend time and on how many people they could rely on for help, such as a ride. With more than 3,600 responses, I study how third spaces and access to them relate to social capital across the city, and I contributed to a report for the city's Department of Mobility and Infrastructure (DOMI) on how residents perceive transportation safety. Follow-up fieldwork observing third spaces around the city is ongoing."
   partners: [domi, safety21]
-  funders: [{ key: nsf, note: "Grant No. 2425121" }]
+  funders: [{ key: nsf, note: "Grant No. 2425121", url: "https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2425121" }]
   outcomes: "report to DOMI on transportation safety perception (December 2026); talk to the Pittsburgh Office of Nighttime Economy, the Pittsburgh Chamber of Connection, and RAND"
 - title: Measuring social connection in Pittsburgh
   dates: "Ongoing"

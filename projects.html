@@ -16,7 +16,7 @@ description: Research projects by Kieran Elrod, with their partners, support, an
     {%- if p.funders %}
     <h3>Funding</h3>
     {%- for f in p.funders %}
-    <div>{% include logo.html key=f.key %}{% if f.note %}<span class="grant">{{ f.note }}</span>{% endif %}</div>
+    <div>{% include logo.html key=f.key note=f.note url=f.url %}</div>
     {%- endfor %}
     {%- endif %}
   </div>
@@ -37,8 +37,8 @@ description: Research projects by Kieran Elrod, with their partners, support, an
 <p class="logo-lead"><strong>{{ g.group }}:</strong></p>
 <ul class="logos">
   {%- for o in g.items %}
-  <li><span class="logo"><img src="{{ '/assets/img/logos/' | append: o.logo | relative_url }}" alt=""></span>
-    <span class="logo-name">{{ o.name }}</span></li>
+  <li><a href="{{ o.url }}"><span class="logo"><img src="{{ '/assets/img/logos/' | append: o.logo | relative_url }}" alt=""></span>
+    <span class="logo-name">{{ o.name }}</span></a></li>
   {%- endfor %}
 </ul>
 {%- endfor %}

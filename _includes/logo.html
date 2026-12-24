@@ -1,4 +1,5 @@
-{%- comment -%} Logo for one supporters.yml key: {% include logo.html key="nsf" %} {%- endcomment -%}
+{%- comment -%} Logo for one supporters.yml key: {% include logo.html key="nsf" note="Grant No. 1" url="https://..." %}
+  `note` (text under the logo) and `url` (overrides the supporter's own link) are optional. {%- endcomment -%}
 {%- for g in site.data.supporters -%}{%- for o in g.items -%}{%- if o.key == include.key -%}
-<img src="{{ '/assets/img/logos/' | append: o.logo | relative_url }}" alt="{{ o.name | escape }}" title="{{ o.name | escape }}">
+<a href="{{ include.url | default: o.url }}"><img src="{{ '/assets/img/logos/' | append: o.logo | relative_url }}" alt="{{ o.name | escape }}" title="{{ o.name | escape }}">{% if include.note %}<span class="grant">{{ include.note }}</span>{% endif %}</a>
 {%- endif -%}{%- endfor -%}{%- endfor -%}
