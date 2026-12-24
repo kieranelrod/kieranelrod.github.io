@@ -1,0 +1,20 @@
+---
+layout: default
+title: Projects
+heading: Projects
+permalink: /projects/
+description: Research projects by Kieran Elrod, with their partners, support, and outcomes
+---
+<p><strong>Supported by:</strong> National Science Foundation (<a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2425121">Strengthening American Infrastructure</a>; Graduate Research Fellowship), Wilton E. Scott Institute for Energy Innovation, Los Alamos National Laboratory</p>
+<p><strong>Partners:</strong> CMU Libraries, City of Pittsburgh Department of Mobility and Infrastructure (DOMI), Safety21, Pittsburgh Chamber of Connection, re+connect, Rebuild Bay County, United Way of Northwest Florida</p>
+{% for p in site.data.projects %}
+<h2>{{ p.title }}</h2>
+<p>{{ p.summary }}</p>
+<ul class="project">
+  {%- if p.partners %}
+  <li><strong>Partners:</strong> {{ p.partners }}</li>
+  {%- endif %}
+  <li><strong>Support:</strong> {{ p.support }}</li>
+  <li><strong>Outcomes:</strong> {% if p.papers %}{% if p.papers contains "," %}Papers{% else %}Paper{% endif %} {% include cite.html keys=p.papers %}{% if p.outcomes %}; {% endif %}{% endif %}{{ p.outcomes }}</li>
+</ul>
+{% endfor %}

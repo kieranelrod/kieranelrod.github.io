@@ -9,6 +9,7 @@ Pushing to `main` builds the site and deploys it to the `gh-pages` branch.
 | --- | --- |
 | Bio / headshot | `index.html`, `assets/img/profile.jpg` |
 | Publications | `_data/publications.yml` (give each a `key`) |
+| Projects (partners, support, outcomes) | `_data/projects.yml`; summary lines in `projects.html` |
 | Bio citations | `{% include cite.html keys="sociability,unbiased" %}` → `[2, 4]`, numbered as on the Publications tab, linked to the DOI |
 | News | `news.md` |
 | Nav tabs | `nav:` in `_config.yml` |

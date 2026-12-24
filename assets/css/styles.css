@@ -75,6 +75,10 @@ ol.pubs li { margin-bottom: .9rem; }
 ol.pubs .links { display: block; margin-top: .15rem; font-size: .9rem; }
 .note { color: var(--muted); font-size: .9rem; }
 
+/* projects */
+ul.project { padding-left: 1.4rem; }
+ul.project li { margin-bottom: .2rem; }
+
 /* news */
 ul.news li { margin-bottom: .4rem; }
 

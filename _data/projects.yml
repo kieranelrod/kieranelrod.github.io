@@ -1,0 +1,29 @@
+# Shown in this order on the Projects page. `papers` takes publication keys from
+# publications.yml ("sociability,unbiased"). `partners`, `papers` and `outcomes` are optional.
+# If a funder or partner is new, also add it to the summary at the top of projects.html.
+- title: Social interaction in third spaces
+  summary: "Measuring and modeling how people use and meet in shared spaces, using privacy-preserving LiDAR and surveys in CMU's Hunt Library."
+  partners: "CMU Libraries"
+  support: "NSF Grant No. 2425121; NSF Graduate Research Fellowship"
+  papers: "defining"
+  outcomes: "flash talk and poster at CPHS 2026; <a href=\"https://cee.engineering.cmu.edu/news/2026/11/4-third-spaces.html\">CMU news feature</a>"
+- title: Street view images as behavioral data
+  summary: "Using street view images to study social behavior in cities, and correcting for the bias in when and where those images are collected."
+  support: "NSF Grant No. 2425121; NSF Graduate Research Fellowship"
+  papers: "sociability,unbiased,toohot"
+  outcomes: "talk at EMI 2026"
+- title: Social capital and resilience on the Gulf Coast
+  summary: "Working with community organizations in Florida to understand how social infrastructure supports social capital and disaster resilience."
+  partners: "re+connect; Rebuild Bay County; United Way of Northwest Florida"
+  support: "Wilton E. Scott Institute for Energy Innovation seed grant"
+  outcomes: "talk to the NIST Community Resilience Team; ongoing"
+- title: Mobility and social connection in Pittsburgh
+  summary: "Using city-wide surveys to study how Pittsburghers perceive transportation safety and where they form social connections."
+  partners: "City of Pittsburgh DOMI; Safety21; Pittsburgh Chamber of Connection"
+  support: "NSF Grant No. 2425121 and NSF Graduate Research Fellowship (DOMI survey work)"
+  outcomes: "report to DOMI on transportation safety perception; talk to the Pittsburgh Office of Nighttime Economy, the Chamber, and RAND; contributions to the US Chamber of Connection's <em>Connected Cities Blueprint</em> (forthcoming)"
+- title: Multi-axis vibration testing (2024)
+  summary: "Choosing shaker locations so that laboratory vibration tests better reproduce field conditions."
+  support: "Los Alamos National Laboratory, through the Los Alamos Dynamics Summer School"
+  papers: "shaker"
+  outcomes: "talks at Los Alamos and Sandia National Laboratories"
