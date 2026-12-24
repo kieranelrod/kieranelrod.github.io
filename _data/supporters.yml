@@ -1,0 +1,16 @@
+# Logo tiles at the top of the Projects page. Leave out `logo` to show only the name.
+# Logo files live in assets/img/logos/.
+- group: Supported by
+  items:
+    - { name: "National Science Foundation", logo: nsf.png }
+    - { name: "Wilton E. Scott Institute for Energy Innovation", logo: scott-institute.svg }
+    - { name: "Los Alamos National Laboratory", logo: lanl.png }
+- group: Partners
+  items:
+    - { name: "CMU Libraries", logo: cmu-libraries.svg }
+    - { name: "City of Pittsburgh Department of Mobility and Infrastructure (DOMI)" }
+    - { name: "Safety21", logo: safety21.png }
+    - { name: "Pittsburgh Chamber of Connection", logo: chamber-of-connection.png }
+    - { name: "re+connect", logo: reconnect.png }
+    - { name: "Rebuild Bay County", logo: rebuild-bay-county.png }
+    - { name: "United Way of Northwest Florida", logo: united-way-nwfl.png }

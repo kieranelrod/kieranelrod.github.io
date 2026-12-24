@@ -79,6 +79,16 @@ ol.pubs .links { display: block; margin-top: .15rem; font-size: .9rem; }
 ul.project { padding-left: 1.4rem; }
 ul.project li { margin-bottom: .2rem; }
 
+.logo-lead { margin-bottom: .4rem; }
+ul.logos { display: flex; flex-wrap: wrap; gap: 1rem 1.25rem; list-style: none; margin: 0 0 1.5rem; padding: 0; }
+ul.logos li { width: 165px; text-align: center; }
+ul.logos .logo { display: flex; align-items: center; justify-content: center; height: 64px; margin-bottom: .3rem; }
+ul.logos img { max-width: 150px; max-height: 60px; width: auto; height: auto; }
+ul.logos .logo-name { display: block; font-size: .8rem; line-height: 1.3; color: var(--muted); }
+ul.logos .text-only { display: flex; align-items: center; }
+ul.logos .text-only .logo-name { font-size: .85rem; font-weight: bold; color: var(--fg); }
+@media (max-width: 480px) { ul.logos li { width: calc(50% - .7rem); } }
+
 /* news */
 ul.news li { margin-bottom: .4rem; }
 

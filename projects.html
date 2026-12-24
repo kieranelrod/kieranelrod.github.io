@@ -5,8 +5,16 @@ heading: Projects
 permalink: /projects/
 description: Research projects by Kieran Elrod, with their partners, support, and outcomes
 ---
-<p><strong>Supported by:</strong> National Science Foundation (<a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2425121">Strengthening American Infrastructure</a>; Graduate Research Fellowship), Wilton E. Scott Institute for Energy Innovation, Los Alamos National Laboratory</p>
-<p><strong>Partners:</strong> CMU Libraries, City of Pittsburgh Department of Mobility and Infrastructure (DOMI), Safety21, Pittsburgh Chamber of Connection, re+connect, Rebuild Bay County, United Way of Northwest Florida</p>
+{%- for g in site.data.supporters %}
+<p class="logo-lead"><strong>{{ g.group }}:</strong></p>
+<ul class="logos">
+  {%- for o in g.items %}
+  <li{% unless o.logo %} class="text-only"{% endunless %}>
+    {%- if o.logo %}<span class="logo"><img src="{{ '/assets/img/logos/' | append: o.logo | relative_url }}" alt=""></span>{% endif -%}
+    <span class="logo-name">{{ o.name }}</span></li>
+  {%- endfor %}
+</ul>
+{%- endfor %}
 {% for p in site.data.projects %}
 <h2>{{ p.title }}</h2>
 <p>{{ p.summary }}</p>
@@ -14,7 +22,9 @@ description: Research projects by Kieran Elrod, with their partners, support, an
   {%- if p.partners %}
   <li><strong>Partners:</strong> {{ p.partners }}</li>
   {%- endif %}
+  {%- if p.support %}
   <li><strong>Support:</strong> {{ p.support }}</li>
+  {%- endif %}
   <li><strong>Outcomes:</strong> {% if p.papers %}{% if p.papers contains "," %}Papers{% else %}Paper{% endif %} {% include cite.html keys=p.papers %}{% if p.outcomes %}; {% endif %}{% endif %}{{ p.outcomes }}</li>
 </ul>
 {% endfor %}
