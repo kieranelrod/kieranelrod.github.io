@@ -41,3 +41,7 @@ Not planned yet; look here before the next redesign.
   One page per research theme: a short theme summary, then a description per grant with its acknowledgment, and a
   sidebar listing each funder with program and grant number, amount, duration and title, then collaborators (faculty, students).
   Worth borrowing as the number of grants grows: theme pages, grant title and duration, named collaborators.
+- **Overall site:** [S. Keshav, University of Cambridge](https://svr-sk818-web.cl.cam.ac.uk/keshav/) (saved Dec 2026).
+  Home page has a short bio and profile links, then current projects, each with a plain-language paragraph and links to
+  the project site, tool or code. Publications can be browsed by area or by date. Has a Research tab split into philosophy,
+  current projects and completed work, plus an Advice section (reading papers, giving talks) and a blog.
