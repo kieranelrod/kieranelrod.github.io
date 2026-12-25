@@ -11,7 +11,7 @@ Pushing to `main` builds the site and deploys it to the `gh-pages` branch.
 | Publications | `_data/publications.yml` (give each a `key`) |
 | Projects | `_data/projects.yml`; funders/partners and logos in `_data/supporters.yml` + `assets/img/logos/` |
 | Bio citations | `{% include cite.html keys="sociability,unbiased" %}` → `[2, 4]`, numbered as on the Publications tab, linked to the DOI |
-| News | `news.md` |
+| News | `news.md`: newest month first, one item per bullet under a month heading (things from the same event share a bullet) |
 | Nav tabs | `nav:` in `_config.yml` |
 | CVs | replace `assets/pdf/Elrod_CV.pdf` (academic) and `assets/pdf/Elrod_CV_1page.pdf` (one page) |
 
