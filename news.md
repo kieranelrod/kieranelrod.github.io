@@ -16,7 +16,7 @@ permalink: /news/
 - My research on measuring and modeling social interaction in third spaces (including the LiDAR testbed in CMU's Hunt Library) was featured in the CMU Civil and Environmental Engineering news story [*Designing spaces that build human connection*](https://cee.engineering.cmu.edu/news/2026/11/4-third-spaces.html).
 - Became an affiliate of the University Center for Social and Urban Research at the University of Pittsburgh.
 - Gave a talk, *Scalably Measuring and Modeling Social Interactions in Social Infrastructure*, at the Cambridge Cognitive Architecture Lab.
-- Gave a talk on sensing space use with LiDAR at CMU's Dynamic Decision Making Laboratory.
+- Gave a talk, *LiNGER: Sensing Space Use in Social Infrastructure With LiDAR*, at CMU's Dynamic Decision Making Laboratory.
 {: .news}
 
 ### October 2026
