@@ -16,6 +16,7 @@ permalink: /news/
 - **2026 May:** Presented the paper [*Towards Unbiased Street View Coverage: How Many New Images Are Needed and Who Should Collect Them?*](https://doi.org/10.1145/3765611.3815493) at ACM Sustainability Week '26 in Banff, Canada. Thank you to ACM SIGEnergy for travel funding!
 - **2026 April:** Awarded the [NSF Graduate Research Fellowship](https://www.research.gov/grfp/AwardeeList.do?method=loadAwardeeList).
 - **2026 March:** Won Best Pitch at the Civil Engineering in the Age of AI Industry Workshop for my presentation titled *Investing in Connection: Predicting the Social Returns of Third Spaces*.
+- **2025 December:** Gave a talk, *Sensing How People Move Through a Building*, to the PPG Paints Arena facilities team in Pittsburgh.
 - **2025 November:** Presented the papers [*Street View Sociability: Interpretable Analysis of Urban Social Behavior Across 15 Cities*](https://doi.org/10.1145/3736425.3772101) and [*Defining Social Capital and Social Infrastructure for Built Environment Design*](https://doi.org/10.1145/3736425.3772324) at ACM BuildSys '25 in Golden, CO.
 - **2025 October:** Attended the University of Michigan NextProf Pathfinder workshop for future engineering faculty, held at my alma mater, UC San Diego. Thank you to the organizers for funding my travel!
 - **2025 September:** Website is (mostly) functional!
